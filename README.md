@@ -1,5 +1,7 @@
 # splint-generator-go
 
+[![ci](https://github.com/andrew-myers-collab/splint-generator-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/splint-generator-go/actions/workflows/ci.yml)
+
 > **Demonstration only. This is not a medical device. Do not use it for patient care, fitting, or fabrication.**
 
 A Go port of the Python project `splint-generator`. It keeps the same rules, rule IDs, formulas,
