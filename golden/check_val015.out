@@ -1,0 +1,3 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+VAL015_vents_overlap.json: 1 error(s)
+  VAL015: vents overlap: pitch 11.8 < vent_diameter + 5

@@ -1,0 +1,18 @@
+{
+ "splint_type": "wrist",
+ "side": "right",
+ "wall_thickness": 2.5,
+ "clearance": 1.5,
+ "trim_ratio": 0.6,
+ "strap_slot_count": 2,
+ "strap_slot_width": 20,
+ "strap_slot_height": 4,
+ "vent_count": 4,
+ "vent_diameter": 5,
+ "forearm_length": 150,
+ "forearm_circumference": 200,
+ "wrist_circumference": 140,
+ "palm_width": 70,
+ "palm_length": 50,
+ "wrist_extension_angle": 10
+}

@@ -1,0 +1,3 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+VAL013_slots_do_not_fit.json: 1 error(s)
+  VAL013: 4 strap slots of width 40 do not fit in the main section (180 mm)

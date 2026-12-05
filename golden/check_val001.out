@@ -1,0 +1,3 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+VAL001_key_of_other_type.json: 1 error(s)
+  VAL001: palm_width: not a key of splint_type finger

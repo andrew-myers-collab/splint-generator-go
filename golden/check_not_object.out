@@ -1,0 +1,3 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+edge_not_object.json: 1 error(s)
+  VAL003: the parameter set must be a JSON object

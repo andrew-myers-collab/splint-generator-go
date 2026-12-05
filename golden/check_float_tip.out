@@ -1,0 +1,13 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+edge_float_tip.json: valid finger set (right)
+  proximal_width: 13.39
+  distal_width: 13.39
+  main_length: 30.00
+  smallest_ring_width: 13.39
+  trim_plane_proximal: 0.00
+  slot_centers: []
+  slot_z: []
+  vent_centers: []
+  bbox_min: [-9.20, 0.00, -8.53]
+  bbox_max: [9.20, 39.20, 0.00]
+  envelope: [18.39, 39.20, 8.53]

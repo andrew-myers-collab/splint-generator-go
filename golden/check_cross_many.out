@@ -1,0 +1,5 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+edge_cross_many.json: 3 error(s)
+  VAL012: 4 x wall_thickness exceeds the smallest ring width 16.1 (the shell would close on itself)
+  VAL013: 1 strap slots of width 40 do not fit in the main section (50 mm)
+  VAL014: strap_slot_width 40 exceeds 0.6 x main section length (30.0)

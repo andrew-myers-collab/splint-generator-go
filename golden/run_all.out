@@ -1,0 +1,10 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+Wrote presets/splint_presets.json (6 synthetic presets, all valid)
+  WRIST-S: wrist width 53.4 mm, forearm width 72.4 mm, expected envelope 80 x 202 x 42 mm
+  WRIST-M: wrist width 61.0 mm, forearm width 83.2 mm, expected envelope 93 x 242 x 53 mm
+  FINGER-M: proximal width 21.8 mm, distal width 18.4 mm, expected envelope 28 x 70 x 14 mm
+  FINGER-TIP: proximal width 18.4 mm, distal width 16.1 mm, expected envelope 24 x 61 x 13 mm
+  THUMB-M: wrist width 61.0 mm, thumb width 21.8 mm, expected envelope 117 x 146 x 27 mm
+  THUMB-L: wrist width 68.7 mm, thumb width 25.1 mm, expected envelope 142 x 165 x 30 mm
+OpenSCAD was not found on this computer. No PNG or STL was rendered.
+Install OpenSCAD or set the OPENSCAD variable to its path, then run this again.

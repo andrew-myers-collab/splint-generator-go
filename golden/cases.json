@@ -1,0 +1,237 @@
+[
+  {
+    "name": "check_finger_m",
+    "category": "clean",
+    "args": [
+      "--check",
+      "FINGER-M.json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "check_wrist_s",
+    "category": "clean",
+    "args": [
+      "--check",
+      "WRIST-S.json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "check_thumb_l",
+    "category": "clean",
+    "args": [
+      "--check",
+      "THUMB-L.json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "check_val001",
+    "category": "defect",
+    "args": [
+      "--check",
+      "VAL001_key_of_other_type.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check_val004",
+    "category": "defect",
+    "args": [
+      "--check",
+      "VAL004_wall_too_thick.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check_val010",
+    "category": "defect",
+    "args": [
+      "--check",
+      "VAL010_forearm_too_small.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check_val011",
+    "category": "defect",
+    "args": [
+      "--check",
+      "VAL011_finger_widens.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check_val013",
+    "category": "defect",
+    "args": [
+      "--check",
+      "VAL013_slots_do_not_fit.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check_val015",
+    "category": "defect",
+    "args": [
+      "--check",
+      "VAL015_vents_overlap.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check_cross_many",
+    "category": "defect",
+    "args": [
+      "--check",
+      "edge_cross_many.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check_thumb_vents",
+    "category": "defect",
+    "args": [
+      "--check",
+      "edge_thumb_vents.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check_float_tip",
+    "category": "edge",
+    "args": [
+      "--check",
+      "edge_float_tip.json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "check_bounds",
+    "category": "edge",
+    "args": [
+      "--check",
+      "edge_bounds.json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "check_wrong_types",
+    "category": "edge",
+    "args": [
+      "--check",
+      "edge_wrong_types.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check_bad_type",
+    "category": "edge",
+    "args": [
+      "--check",
+      "edge_bad_type.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check_not_object",
+    "category": "edge",
+    "args": [
+      "--check",
+      "edge_not_object.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check_repr",
+    "category": "edge",
+    "args": [
+      "--check",
+      "edge_repr.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check_missing",
+    "category": "error",
+    "args": [
+      "--check",
+      "no_such_file.json"
+    ],
+    "exit": 2
+  },
+  {
+    "name": "only_unknown",
+    "category": "error",
+    "args": [
+      "--only",
+      "NOPE"
+    ],
+    "exit": 2
+  },
+  {
+    "name": "density_negative",
+    "category": "error",
+    "args": [
+      "--density",
+      "-1"
+    ],
+    "exit": 2
+  },
+  {
+    "name": "mass_ascii",
+    "category": "mass",
+    "args": [
+      "--mass",
+      "box_ascii.stl"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "mass_binary_petg",
+    "category": "mass",
+    "args": [
+      "--mass",
+      "box_binary.stl",
+      "--material",
+      "PETG"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "mass_ascii_density",
+    "category": "mass",
+    "args": [
+      "--mass",
+      "box_ascii.stl",
+      "--density",
+      "2.5"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "mass_missing",
+    "category": "error",
+    "args": [
+      "--mass",
+      "no_such_file.stl"
+    ],
+    "exit": 2
+  },
+  {
+    "name": "run_all",
+    "category": "run",
+    "args": [],
+    "exit": 0
+  },
+  {
+    "name": "run_only_thumb_l",
+    "category": "run",
+    "args": [
+      "--only",
+      "THUMB-L"
+    ],
+    "exit": 0
+  }
+]

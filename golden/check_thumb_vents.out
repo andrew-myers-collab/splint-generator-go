@@ -1,0 +1,4 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+edge_thumb_vents.json: 2 error(s)
+  VAL015: vents overlap: pitch 3.6 < vent_diameter + 5
+  VAL016: vent_diameter exceeds 0.4 x the smallest ring width (6.0)

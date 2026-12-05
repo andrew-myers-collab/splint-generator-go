@@ -1,0 +1,14 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+edge_wrong_types.json: 12 error(s)
+  VAL001: colour: unknown key
+  VAL001: tip_closed: not a key of splint_type wrist
+  VAL005: side: 'up' is not one of right, left
+  VAL004: wall_thickness: 2.2 is not on the 0.5 step
+  VAL003: clearance: not a number (True)
+  VAL004: trim_ratio: 0.9 is outside 0.5..0.7
+  VAL003: vent_count: must be a whole number (2.5)
+  VAL003: forearm_length: not a number ('180')
+  VAL003: forearm_circumference: not a number ({'x': 1})
+  VAL003: palm_width: not a number (None)
+  VAL002: palm_length: missing
+  VAL003: wrist_extension_angle: not a number ([1, 'a', False])

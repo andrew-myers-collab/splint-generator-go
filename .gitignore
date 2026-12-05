@@ -1,0 +1,16 @@
+# Build output
+*.exe
+*.test
+*.wasm
+/splint-generator-go
+demo-output.txt
+
+# Written by the default command
+/presets/
+
+# Python cache from golden/make_golden.py
+__pycache__/
+
+# Editors
+.vscode/
+.idea/

@@ -1,0 +1,17 @@
+{
+ "splint_type": "thumb",
+ "side": "left",
+ "wall_thickness": 3.5,
+ "clearance": 2,
+ "trim_ratio": 0.55,
+ "strap_slot_count": 2,
+ "strap_slot_width": 30,
+ "strap_slot_height": 4,
+ "vent_count": 3,
+ "vent_diameter": 6,
+ "wrist_circumference": 180,
+ "thumb_length": 70,
+ "thumb_circumference": 75,
+ "thumb_abduction_angle": 55,
+ "thumb_forearm_length": 110
+}

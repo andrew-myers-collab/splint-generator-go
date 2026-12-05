@@ -1,0 +1,7 @@
+{
+ "splint_type": "elbow",
+ "side": "left",
+ "wall_thickness": 3,
+ "elbow_angle": 90,
+ "palm_width": 80
+}

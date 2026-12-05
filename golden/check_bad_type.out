@@ -1,0 +1,9 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+edge_bad_type.json: 7 error(s)
+  VAL001: elbow_angle: unknown key
+  VAL005: splint_type: 'elbow' is not one of wrist, finger, thumb
+  VAL002: clearance: missing
+  VAL002: trim_ratio: missing
+  VAL002: strap_slot_count: missing
+  VAL002: strap_slot_width: missing
+  VAL002: strap_slot_height: missing

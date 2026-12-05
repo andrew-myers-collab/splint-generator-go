@@ -1,0 +1,3 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+VAL010_forearm_too_small.json: 1 error(s)
+  VAL010: forearm_circumference must be at least wrist_circumference + 10

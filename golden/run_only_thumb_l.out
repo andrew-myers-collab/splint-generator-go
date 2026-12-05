@@ -1,0 +1,5 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+Wrote presets/splint_presets.json (6 synthetic presets, all valid)
+  THUMB-L: wrist width 68.7 mm, thumb width 25.1 mm, expected envelope 142 x 165 x 30 mm
+OpenSCAD was not found on this computer. No PNG or STL was rendered.
+Install OpenSCAD or set the OPENSCAD variable to its path, then run this again.

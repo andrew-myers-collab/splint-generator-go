@@ -1,0 +1,14 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+WRIST-S.json: valid wrist set (right)
+  wrist_width: 53.41
+  forearm_width: 72.39
+  palm_width: 70
+  main_length: 150
+  smallest_ring_width: 56.41
+  trim_plane_proximal: 5.73
+  slot_centers: [20.00, 130.00]
+  slot_z: [-0.53, -1.97]
+  vent_centers: [25.00, 58.33, 91.67, 125.00]
+  bbox_min: [-40.19, 0.00, -31.15]
+  bbox_max: [40.19, 201.76, 11.05]
+  envelope: [80.39, 201.76, 42.19]

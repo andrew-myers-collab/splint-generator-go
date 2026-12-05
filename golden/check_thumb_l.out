@@ -1,0 +1,13 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+THUMB-L.json: valid thumb set (left)
+  wrist_width: 68.67
+  thumb_width: 25.11
+  main_length: 110
+  smallest_ring_width: 29.11
+  trim_plane_proximal: 2.43
+  slot_centers: [25.00, 85.00]
+  slot_z: [-3.57, -3.57]
+  vent_centers: [25.00, 55.00, 85.00]
+  bbox_min: [-102.03, 0.00, -27.82]
+  bbox_max: [39.84, 164.94, 2.43]
+  envelope: [141.87, 164.94, 30.25]

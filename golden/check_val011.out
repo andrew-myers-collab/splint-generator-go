@@ -1,0 +1,3 @@
+Demo splint generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+VAL011_finger_widens.json: 1 error(s)
+  VAL011: finger_circ_distal must not exceed finger_circ_proximal

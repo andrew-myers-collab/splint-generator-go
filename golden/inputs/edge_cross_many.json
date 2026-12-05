@@ -1,0 +1,14 @@
+{
+ "splint_type": "finger",
+ "side": "right",
+ "wall_thickness": 5.0,
+ "clearance": 0,
+ "trim_ratio": 0.6,
+ "strap_slot_count": 1,
+ "strap_slot_width": 40,
+ "strap_slot_height": 3,
+ "finger_length": 50,
+ "finger_circ_proximal": 55,
+ "finger_circ_distal": 48,
+ "tip_closed": true
+}
